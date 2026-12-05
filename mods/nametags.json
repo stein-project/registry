@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Nametags",
+  "author": "X4vieer",
+  "homepage": "https://github.com/stein-project/nametags-mod",
+  "source": "https://stein-project.github.io/registry/mods/nametags.json",
+  "mods": [
+    {
+      "id": "nametags",
+      "modId": "steinnametags",
+      "name": "Nametags",
+      "file": "Nametags.steinmod",
+      "version": "0.1.0",
+      "url": "https://github.com/stein-project/nametags-mod/releases/download/v0.1.0/Nametags.steinmod",
+      "sha256": "939f8de50ba36e8a8f308b843cfc2e3b1598a178a937c17e9d38c60198cf5b4a",
+      "loader": "0.2.0",
+      "description": "O visual dos nomes acima das cabeças: fundo, cantos arredondados, sombra, cor, tamanho e altura."
+    }
+  ]
+}

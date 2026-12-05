@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Hitboxes",
+  "author": "X4vieer",
+  "homepage": "https://github.com/stein-project/hitboxes-mod",
+  "source": "https://stein-project.github.io/registry/mods/hitboxes.json",
+  "mods": [
+    {
+      "id": "hitbox",
+      "modId": "steinhitbox",
+      "name": "Hitboxes",
+      "file": "Hitboxes.steinmod",
+      "version": "0.1.0",
+      "url": "https://github.com/stein-project/hitboxes-mod/releases/download/v0.1.0/Hitboxes.steinmod",
+      "sha256": "d9803f5301d532bf96a1edf01cfcbe67012b697011f5d8cd2024334e874a9014",
+      "loader": "0.2.0",
+      "description": "Hitboxes com estilo próprio no lugar das do F3+B, por tipo de entidade."
+    }
+  ]
+}

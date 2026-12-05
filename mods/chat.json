@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Chat",
+  "author": "X4vieer",
+  "homepage": "https://github.com/stein-project/chat-mod",
+  "source": "https://stein-project.github.io/registry/mods/chat.json",
+  "mods": [
+    {
+      "id": "chat",
+      "modId": "steinchat",
+      "name": "Chat",
+      "file": "Chat.steinmod",
+      "version": "0.1.0",
+      "url": "https://github.com/stein-project/chat-mod/releases/download/v0.1.0/Chat.steinmod",
+      "sha256": "b471d5bd9073c0c146d2e427f4f7b7c1a71c0b59c91715da84eed98f94dcc9d7",
+      "loader": "0.2.0",
+      "description": "Chat melhorado - mensagens repetidas agrupadas, histórico, horário, menções, espiar e clique seguro."
+    }
+  ]
+}
