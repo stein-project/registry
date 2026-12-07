@@ -21,8 +21,8 @@ the starting point; the published ones are the current ones.
 
 | File | Read by | What it holds |
 |---|---|---|
-| `stein.json` | Loader, Stein Client, installer | links (Discord, site, player heads), the latest pack version, the menu news, the official mods enabled by default and their indexes (`sources`) |
-| `mods/<id>.json` | Stein Client, installer | each official mod's index (the `steinmods.json` format): version, file, sha256, minimum Loader, and its `versions` history; the extras (Keybind, Minimap, Mouse, Combat) too, which the player adds by this link |
+| `stein.json` | Loader, Stein Client, installer | links (Discord, site, player heads), the latest pack version, the menu news and the indexes of every official mod (`sources`) |
+| `mods/<id>.json` | Stein Client, installer | each official mod's index (the `steinmods.json` format): version, file, sha256, minimum Loader, and its `versions` history |
 | `packs.json` | Stein Client | the pack versions the player can choose from (Stein Bridge and Stein Loader together), test ones included |
 | `client.json` | Stein Client | the launcher's latest version: download base and sha256 of each executable |
 | `launch.json` | Stein Client | the game's memory and Java arguments |
@@ -46,15 +46,15 @@ as 1); a program skips a file whose schema it does not know and keeps its last c
              "heads": "https://mc-heads.net/avatar/{uuid}/{size}" },
   "latest": { "version": "0.1.35", "url": "https://github.com/stein-project/installer/releases/latest" },
   "news": { "id": "discord", "title": { "pt_BR": "...", "en_US": "..." }, "text": { "...": "..." }, "url": "https://..." },
-  "defaultMods": ["hud", "connect", "replay"],
+  "defaultMods": [],
   "sources": ["https://stein-project.github.io/registry/mods/hud.json", "..."],
-  "extras": ["https://stein-project.github.io/registry/mods/keybind.json", "..."] }
+  "extras": [] }
 ```
 
-`latest` comes from the installer's releases (`tools/collect.sh`). `sources` are the official mods; a mod that joins
-also needs its line in `tools/releases.tsv`. `extras` are the official mods the player adds by hand (Keybind, Minimap,
-Mouse, Combat): the Stein Client shows their release notes in a tab of their own and installs none of them until the
-player adds it.
+`latest` comes from the installer's releases (`tools/collect.sh`). `sources` are every official mod: the Stein Client
+lists all of them in Mods, and a mod that joins also needs its line in `tools/releases.tsv`. `defaultMods` are the ones
+turned on for a new player: none, since Stein Client 0.3.13 (older launchers fall back to HUD, Connect and Replay
+when the list is empty). `extras` is kept empty for older launchers, which read it as official mods added by hand.
 
 **`breaks.json`** — a change of behaviour between a mod and the Loader that the files cannot show, written down when
 someone finds it. Before the game opens the Stein Client checks each mod in the folder against the installed Loader

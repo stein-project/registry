@@ -24,19 +24,12 @@
     },
     "url": "https://discord.gg/MEHE9b5bjj"
   },
-  "defaultMods": [
-    "hud",
-    "connect",
-    "replay",
-    "sprint"
-  ],
+  "defaultMods": [],
   "sources": [
     "https://stein-project.github.io/registry/mods/hud.json",
     "https://stein-project.github.io/registry/mods/connect.json",
     "https://stein-project.github.io/registry/mods/replay.json",
-    "https://stein-project.github.io/registry/mods/sprint.json"
-  ],
-  "extras": [
+    "https://stein-project.github.io/registry/mods/sprint.json",
     "https://stein-project.github.io/registry/mods/keybind.json",
     "https://stein-project.github.io/registry/mods/minimap.json",
     "https://stein-project.github.io/registry/mods/mouse.json",
@@ -44,5 +37,6 @@
     "https://stein-project.github.io/registry/mods/chat.json",
     "https://stein-project.github.io/registry/mods/hitboxes.json",
     "https://stein-project.github.io/registry/mods/nametags.json"
-  ]
+  ],
+  "extras": []
 }
