@@ -48,13 +48,14 @@ as 1); a program skips a file whose schema it does not know and keeps its last c
   "news": { "id": "discord", "title": { "pt_BR": "...", "en_US": "..." }, "text": { "...": "..." }, "url": "https://..." },
   "defaultMods": [],
   "sources": ["https://stein-project.github.io/registry/mods/hud.json", "..."],
-  "extras": [] }
+  "extras": ["https://stein-project.github.io/registry/mods/mouse.json", "..."] }
 ```
 
-`latest` comes from the installer's releases (`tools/collect.sh`). `sources` are every official mod: the Stein Client
+`latest` comes from the installer's releases (`tools/collect.sh`). `sources` are the official mods: the Stein Client
 lists all of them in Mods, and a mod that joins also needs its line in `tools/releases.tsv`. `defaultMods` are the ones
 turned on for a new player: none, since Stein Client 0.3.13 (older launchers fall back to HUD, Connect and Replay
-when the list is empty). `extras` is kept empty for older launchers, which read it as official mods added by hand.
+when the list is empty). `extras` are the additions (Mouse, Combat): the player adds them by hand, and the Stein Client
+shows their release notes in a tab of their own and installs none of them until the player adds it.
 
 **`breaks.json`** — a change of behaviour between a mod and the Loader that the files cannot show, written down when
 someone finds it. Before the game opens the Stein Client checks each mod in the folder against the installed Loader
