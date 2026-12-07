@@ -32,11 +32,12 @@
     "https://stein-project.github.io/registry/mods/sprint.json",
     "https://stein-project.github.io/registry/mods/keybind.json",
     "https://stein-project.github.io/registry/mods/minimap.json",
-    "https://stein-project.github.io/registry/mods/mouse.json",
-    "https://stein-project.github.io/registry/mods/combat.json",
     "https://stein-project.github.io/registry/mods/chat.json",
     "https://stein-project.github.io/registry/mods/hitboxes.json",
     "https://stein-project.github.io/registry/mods/nametags.json"
   ],
-  "extras": []
+  "extras": [
+    "https://stein-project.github.io/registry/mods/mouse.json",
+    "https://stein-project.github.io/registry/mods/combat.json"
+  ]
 }
