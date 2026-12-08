@@ -34,7 +34,9 @@
     "https://stein-project.github.io/registry/mods/minimap.json",
     "https://stein-project.github.io/registry/mods/chat.json",
     "https://stein-project.github.io/registry/mods/hitboxes.json",
-    "https://stein-project.github.io/registry/mods/nametags.json"
+    "https://stein-project.github.io/registry/mods/nametags.json",
+    "https://stein-project.github.io/registry/mods/freelook.json",
+    "https://stein-project.github.io/registry/mods/fullbright.json"
   ],
   "extras": [
     "https://stein-project.github.io/registry/mods/mouse.json",
