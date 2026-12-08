@@ -3,8 +3,7 @@
 # "steinmods.json" is a mod's index, "update.json" the Stein Client's, "installer" the "latest" and "test.loader" of
 # stein.json, "packs" the pack history (packs.json). The fourth column starts the version history the Stein Client
 # offers (tools/history.py): releases from that tag on, never earlier. An official mod also needs its index in
-# "sources" of stein.json; an extra (Keybind, Minimap, Mouse, Combat, Chat, Hitboxes, Nametags) is added by the
-# player with its registry link.
+# "sources" of stein.json; an extra (Mouse, Combat) is added by the player with its registry link.
 mods/hud.json	stein-project/hud	steinmods.json	v0.1.17
 mods/connect.json	stein-project/connect	steinmods.json	v0.1.9
 mods/keybind.json	stein-project/keybind	steinmods.json	v0.1.3
@@ -16,6 +15,8 @@ mods/combat.json	stein-project/combat	steinmods.json	v0.1.30
 mods/chat.json	stein-project/chat-mod	steinmods.json	v0.1.0
 mods/hitboxes.json	stein-project/hitboxes-mod	steinmods.json	v0.1.0
 mods/nametags.json	stein-project/nametags-mod	steinmods.json	v0.1.0
+mods/freelook.json	stein-project/freelook-mod	steinmods.json	v0.1.0
+mods/fullbright.json	stein-project/fullbright-mod	steinmods.json	v0.1.0
 client.json	stein-project/client	update.json
 stein.json	stein-project/installer	installer
 packs.json	stein-project/installer	packs	v0.1.44

@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Freelook",
+  "author": "X4vieer",
+  "homepage": "https://github.com/stein-project/freelook-mod",
+  "source": "https://stein-project.github.io/registry/mods/freelook.json",
+  "mods": [
+    {
+      "id": "freelook",
+      "modId": "steinfreelook",
+      "name": "Freelook",
+      "file": "Freelook.steinmod",
+      "version": "0.1.0",
+      "url": "https://github.com/stein-project/freelook-mod/releases/download/v0.1.0/Freelook.steinmod",
+      "sha256": "4c01bef625e3c31059f30158c038971b78f990256e71bbc970c708475abc41d4",
+      "loader": "0.2.0",
+      "description": "Segure uma tecla e a câmera gira em volta do jogador, sem mudar para onde ele olha."
+    }
+  ]
+}

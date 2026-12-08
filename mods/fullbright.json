@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Fullbright",
+  "author": "X4vieer",
+  "homepage": "https://github.com/stein-project/fullbright-mod",
+  "source": "https://stein-project.github.io/registry/mods/fullbright.json",
+  "mods": [
+    {
+      "id": "fullbright",
+      "modId": "steinfullbright",
+      "name": "Fullbright",
+      "file": "Fullbright.steinmod",
+      "version": "0.1.0",
+      "url": "https://github.com/stein-project/fullbright-mod/releases/download/v0.1.0/Fullbright.steinmod",
+      "sha256": "ec0a7e4450ebbd2a25e8c752354799ac7067cd8149744ae414fe461ff8dcff71",
+      "loader": "0.2.0",
+      "description": "Tudo iluminado no brilho máximo, sem escuridão em cavernas ou à noite, com uma tecla para ligar e desligar."
+    }
+  ]
+}
