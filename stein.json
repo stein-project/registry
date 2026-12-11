@@ -36,7 +36,8 @@
     "https://stein-project.github.io/registry/mods/hitboxes.json",
     "https://stein-project.github.io/registry/mods/nametags.json",
     "https://stein-project.github.io/registry/mods/freelook.json",
-    "https://stein-project.github.io/registry/mods/fullbright.json"
+    "https://stein-project.github.io/registry/mods/fullbright.json",
+    "https://stein-project.github.io/registry/mods/blockoverlay.json"
   ],
   "extras": [
     "https://stein-project.github.io/registry/mods/mouse.json",

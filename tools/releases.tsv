@@ -17,6 +17,7 @@ mods/hitboxes.json	stein-project/hitboxes-mod	steinmods.json	v0.1.0
 mods/nametags.json	stein-project/nametags-mod	steinmods.json	v0.1.0
 mods/freelook.json	stein-project/freelook-mod	steinmods.json	v0.1.0
 mods/fullbright.json	stein-project/fullbright-mod	steinmods.json	v0.1.0
+mods/blockoverlay.json	stein-project/blockoverlay-mod	steinmods.json	v0.1.0
 client.json	stein-project/client	update.json
 stein.json	stein-project/installer	installer
 packs.json	stein-project/installer	packs	v0.1.44
