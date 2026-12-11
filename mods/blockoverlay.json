@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Block Overlay",
+  "author": "X4vieer",
+  "homepage": "https://github.com/stein-project/blockoverlay-mod",
+  "source": "https://stein-project.github.io/registry/mods/blockoverlay.json",
+  "mods": [
+    {
+      "id": "blockoverlay",
+      "modId": "steinblockoverlay",
+      "name": "Block Overlay",
+      "file": "BlockOverlay.steinmod",
+      "version": "0.1.0",
+      "url": "https://github.com/stein-project/blockoverlay-mod/releases/download/v0.1.0/BlockOverlay.steinmod",
+      "sha256": "eaa0b0c1657fadeebad66d2603e37d8f251cc0b0b15f4373749114574ac6f83d",
+      "loader": "0.2.0",
+      "description": "O contorno do bloco que você mira com estilo próprio: cor, opacidade, espessura, preenchimento e arco-íris."
+    }
+  ]
+}
